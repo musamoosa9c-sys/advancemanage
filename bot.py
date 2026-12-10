@@ -1,3 +1,4 @@
+import re
 import os, asyncio, logging, sqlite3
 import aiohttp
 from datetime import datetime
